@@ -1,0 +1,38 @@
+{
+  "name": "morph-compaction",
+  "version": "0.2.0",
+  "description": "Compact Codex session history through Morph with bundled manual, threshold-gated stop hooks, and restore workflows.",
+  "author": {
+    "name": "Morph",
+    "url": "https://morphllm.com"
+  },
+  "homepage": "https://github.com/CanerKocak/morph-codex-plugin-clean",
+  "repository": "https://github.com/CanerKocak/morph-codex-plugin-clean",
+  "license": "MIT",
+  "keywords": [
+    "morph",
+    "compaction",
+    "codex"
+  ],
+  "skills": "./skills/",
+  "hooks": "./hooks.json",
+  "interface": {
+    "displayName": "Morph Compaction",
+    "shortDescription": "Compact large Codex sessions with Morph and restore cached context on resume",
+    "longDescription": "This plugin adds manual Morph compaction plus threshold-gated Stop hooks and SessionStart restore for resumed Codex sessions. It does not replace Codex core /compact behavior.",
+    "developerName": "Morph",
+    "category": "Coding",
+    "capabilities": [
+      "Interactive"
+    ],
+    "websiteURL": "https://morphllm.com",
+    "privacyPolicyURL": "https://morphllm.com",
+    "termsOfServiceURL": "https://morphllm.com",
+    "defaultPrompt": [
+      "Compact a large Codex session with Morph.",
+      "Restore Morph compaction context when resuming a Codex session."
+    ],
+    "brandColor": "#0F172A",
+    "screenshots": []
+  }
+}
